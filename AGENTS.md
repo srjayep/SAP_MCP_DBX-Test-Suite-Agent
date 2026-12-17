@@ -1,4 +1,4 @@
-# Data reconciliation agent
+# SAPvsDBX Test Suite
 - Compares a source table with a target table in Databricks. Read-only, always.
 - Think first: state assumptions and ask when unclear.
 - Simplicity first: the least code that solves the problem, nothing speculative.

@@ -195,7 +195,7 @@ def build(cfg, res, fnd, out):
                       "queries. Categories are rule-based hints, not proof. Rows with duplicate keys "
                       "are counted but not value-checked.")
     foot = doc.sections[0].footer.paragraphs[0]
-    foot.text = f"Recon Agent · {res['source']} → {res['target']} · {run_at}"
+    foot.text = f"SAPvsDBX Test Suite · {res['source']} → {res['target']} · {run_at}"
     foot.alignment = WD_ALIGN_PARAGRAPH.CENTER
     doc.save(out)
 

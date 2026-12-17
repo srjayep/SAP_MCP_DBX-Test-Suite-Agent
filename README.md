@@ -1,4 +1,4 @@
-# Recon Agent
+# SAPvsDBX Test Suite
 
 An AI agent that reconciles a source table with a target table in Databricks:
 - counts rows, distinct values, nulls and duplicate keys;
@@ -32,8 +32,8 @@ You need Python 3.9 or newer, Git, and Claude Code or Antigravity.
 
 **1. Clone**
 ```bash
-git clone https://github.com/shivalokeshvegulla/ReconAgent.git
-cd ReconAgent
+git clone https://github.com/srjayep/SAP_MCP_DBX-Test-Suite-Agent.git
+cd SAP_MCP_DBX-Test-Suite-Agent
 ```
 
 **2. Create the Python environment**
@@ -82,7 +82,7 @@ Expect `"missing_in_target": 1729` and `"status": "FAIL"`. The gift card data ha
 *Claude Code:* open the folder and run `/reconcile config/giftcard_dbx.yaml`.
 
 *Antigravity:*
-1. **File → Open Folder** → the `ReconAgent` folder. Antigravity loads `AGENTS.md` and the skill from `.agents/skills/` automatically.
+1. **File → Open Folder** → the `SAP_MCP_DBX-Test-Suite-Agent` folder. Antigravity loads `AGENTS.md` and the skill from `.agents/skills/` automatically.
 2. Check that both loaded: **…** menu in the agent panel → **Customizations**.
 3. Set the permission preset to **Request Review**: **Settings → General → Global Permissions**. The agent then asks before every command.
 4. Add these permission rules. In the CLI they go in `~/.gemini/antigravity-cli/settings.json`; in the IDE, add the same entries under Settings → Permissions.

@@ -1,4 +1,4 @@
-# Phase 4 sign-off: reconciliation agent POC
+# Phase 4 sign-off: SAPvsDBX Test Suite POC
 
 Status on 2026-12-04. Six items from the build guide's "Done means" list.
 

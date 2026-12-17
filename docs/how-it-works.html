@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recon Agent A to Z</title>
+<title>SAPvsDBX Test Suite A to Z</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -103,7 +103,7 @@ figcaption{font-size:14px;color:var(--mut);margin-top:8px}
 <div class="wrap">
 <div class="head">
 <div>
-<h1>The Recon Agent, from A to Z</h1>
+<h1>SAPvsDBX Test Suite, from A to Z</h1>
 <p class="lead">Python measures, the AI investigates and explains. Scripts run read-only SQL in Databricks and return counts. The AI reads those counts, looks through Git, Delta and scheduler history for the cause, tests its guesses with more counts, and writes a Word report. Every number comes from a script; the AI writes only the explanation.</p>
 </div>
 <div>
@@ -252,7 +252,7 @@ figcaption{font-size:14px;color:var(--mut);margin-top:8px}
 <div class="panel">
 <h3>Claude Code</h3>
 <ol>
-<li>Open the <code>recon-agent</code> folder in Claude Code (desktop app, terminal <code>claude</code>, or IDE).</li>
+<li>Open the <code>SAP_MCP_DBX-Test-Suite-Agent</code> folder in Claude Code (desktop app, terminal <code>claude</code>, or IDE).</li>
 <li>At session start it loads <code>CLAUDE.md</code>, which imports <code>AGENTS.md</code>: the rules are now in the model's context.</li>
 <li>It finds <code>.claude/skills/reconcile/SKILL.md</code>. Only the skill's name and one-line description are loaded at first.</li>
 <li>It applies <code>.claude/settings.json</code>: which commands run without asking, and which are denied (reading <code>.env</code>, <code>data/</code>, running <code>probe_write.py</code>).</li>
@@ -262,7 +262,7 @@ figcaption{font-size:14px;color:var(--mut);margin-top:8px}
 <div class="panel">
 <h3>Google Antigravity</h3>
 <ol>
-<li>File, Open Folder, the cloned <code>ReconAgent</code> folder.</li>
+<li>File, Open Folder, the cloned <code>SAP_MCP_DBX-Test-Suite-Agent</code> folder.</li>
 <li>It loads <code>AGENTS.md</code> directly and the identical skill from <code>.agents/skills/reconcile/</code>.</li>
 <li>Permissions live in Antigravity's own settings on each device, not in the repo. Set Request Review and add the allow and deny rules from the README.</li>
 <li>Approve network access when the agent runs <code>recon.py</code>: the default terminal sandbox has none.</li>
